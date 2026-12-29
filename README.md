@@ -10,6 +10,14 @@
 
 ---
 
+## Executive Impact & Contribution Highlights
+
+- **Quantified** workforce attrition drivers across `N = 1,470` IBM HR records in **both R and Python** (`pandas`, `scipy`, `matplotlib`, `seaborn`, `scikit-learn`), proving a statistically significant **`$2,046/mo` stayer-vs-leaver pay gap** (`p < 0.001`) and `67.5%` below-median leaver concentration.
+- **Upgraded** binary attrition modeling from a classroom Linear Probability Model (`lm`) to proper **Logistic Regression (`glm` in R)** and **class-balanced Logistic Regression + Random Forest pipelines in Python** while standardizing currency to USD (`$`).
+- **Delivered** an interactive 4-tab **Streamlit People Analytics Workbench**, CLT resampling lab, `pytest` suite, and a walkthrough notebook ([ibm_hr_attrition_analysis.ipynb](notebooks/ibm_hr_attrition_analysis.ipynb)).
+
+---
+
 ## 1. Overview & Business Problem
 
 Employee attrition carries high replacement, onboarding, and productivity costs. Using the **IBM HR Analytics dataset (`N = 1,470`)**, this project combines classical **inferential statistics** (Welch $t$-test, one-proportion Z-test, 95% Confidence Intervals, ANOVA, Central Limit Theorem resampling) with **predictive classification** (`LogisticRegression` & `RandomForestClassifier` with class-imbalance balancing) in both **R** and **Python**.
