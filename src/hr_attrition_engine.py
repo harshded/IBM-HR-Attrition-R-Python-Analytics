@@ -60,7 +60,7 @@ def _normal_two_tailed_p(z: float) -> float:
     return math.erfc(abs(z) / math.sqrt(2.0))
 
 
-# Client Note: Computes the 95% salary confidence range and checks if average pay differs from $6,500.
+# Compute 95% CI [$6,262, $6,744] and Z-test; p = 0.981 indicates sample mean ($6,503) is statistically indistinguishable from $6,500.
 def compute_confidence_interval_and_z(
     mean_usd: float = HR_VERIFIED_STATS["mean_income_usd"],
     sd_usd: float = HR_VERIFIED_STATS["sd_income_usd"],
@@ -82,7 +82,7 @@ def compute_confidence_interval_and_z(
     }
 
 
-# Client Note: Checks if the company's 16.12% attrition rate is statistically below a target benchmark.
+# Run one-proportion Z-test vs. 20% target; z = -3.72 (p = 0.0002) confirms attrition is significantly below benchmark.
 def compute_one_proportion_z_test(
     k_success: int = HR_VERIFIED_STATS["n_left"],
     n_total: int = HR_VERIFIED_STATS["n_total"],
@@ -102,7 +102,7 @@ def compute_one_proportion_z_test(
     }
 
 
-# Client Note: Simulates 1,000 random employee samples to visually prove the Central Limit Theorem.
+# Simulate CLT sample means; empirical SD closely matching sigma/sqrt(n) validates normal-theory confidence intervals.
 def simulate_clt_sampling_means(
     sample_size: int = 30,
     n_trials: int = 1000,
@@ -136,7 +136,7 @@ def simulate_clt_sampling_means(
     }
 
 
-# Client Note: Estimates an individual employee's chance of leaving based on pay, tenure, and overtime.
+# Score individual attrition probability; higher risk tiers flag low-pay, short-tenure, overtime-heavy profiles for HR intervention.
 def score_employee_attrition_risk(
     monthly_income_usd: float,
     years_at_company: int,
