@@ -2,9 +2,11 @@
 
 > **Dual-Language People Analytics Portfolio Project — R (`dplyr`, `ggplot2`, Hypothesis Tests, CLT, Logistic `glm`) + Python (`pandas`, `scipy`, `matplotlib`, `seaborn`, `scikit-learn`) + Interactive Streamlit Workbench**
 
-[![Live Interactive App](https://img.shields.io/badge/Streamlit-People%20Analytics%20Workbench-FF4B4B?logo=streamlit&logoColor=white)](https://share.streamlit.io/) *(Update with deployed Streamlit Community Cloud URL)*
+[![Live Interactive App](https://img.shields.io/badge/Streamlit-People%20Analytics%20Workbench-FF4B4B?logo=streamlit&logoColor=white)](https://ibm-hr-attrition-r-python-analytics.streamlit.app)
 [![R](https://img.shields.io/badge/R-dplyr%20%7C%20ggplot2%20%7C%20glm-276DC3?logo=r&logoColor=white)](r_scripts/ibm_hr_attrition_analysis.R)
 [![Python](https://img.shields.io/badge/Python-pandas%20%7C%20seaborn%20%7C%20sklearn-3776AB?logo=python&logoColor=white)](python/ibm_hr_attrition_ml.py)
+
+> **Live Interactive Dashboard:** [`IBM HR Employee Attrition`](https://ibm-hr-attrition-r-python-analytics.streamlit.app)  
 
 ---
 

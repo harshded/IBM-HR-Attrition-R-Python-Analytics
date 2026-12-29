@@ -40,6 +40,7 @@ def run_python_hr_pipeline(csv_path: pathlib.Path = DATA_PATH) -> None:
     df = pd.read_csv(csv_path)
     df["Attrition_Binary"] = (df["Attrition"] == "Yes").astype(int)
 
+    # Client Note: Runs Welch t-test, Department ANOVA, and tenure-pay correlation in Python (scipy).
     # 1. Descriptive Stats & Hypothesis Tests (scipy.stats)
     inc = df["MonthlyIncome"]
     stayed = df.loc[df["Attrition"] == "No", "MonthlyIncome"]
@@ -56,6 +57,7 @@ def run_python_hr_pipeline(csv_path: pathlib.Path = DATA_PATH) -> None:
     print(f"One-Way ANOVA (Income ~ Department): F={f_stat:.3f}, p={anova_pval:.4f}")
     print(f"Pearson r (YearsAtCompany vs Income): r={corr_r:.3f}, p={corr_p:.4e}")
 
+    # Client Note: Generates clean publication-ready salary distribution and attrition boxplots.
     # 2. Seaborn & Matplotlib Visuals
     sns.set_theme(style="whitegrid")
     fig, axes = plt.subplots(1, 2, figsize=(13, 5))
@@ -70,6 +72,7 @@ def run_python_hr_pipeline(csv_path: pathlib.Path = DATA_PATH) -> None:
     plt.savefig(OUT_DIR / "python_income_eda.png", dpi=150)
     plt.close()
 
+    # Client Note: Trains balanced Logistic Regression & Random Forest models to flag high-risk attrition.
     # 3. Predictive ML Pipeline (Logistic Regression vs. Random Forest)
     num_cols = ["Age", "MonthlyIncome", "YearsAtCompany", "TotalWorkingYears", "DistanceFromHome", "JobSatisfaction", "WorkLifeBalance"]
     cat_cols = ["Department", "OverTime", "MaritalStatus", "BusinessTravel"]
